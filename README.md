@@ -4,9 +4,9 @@ _Synced by AILeetHub._
 
 <!-- AILEETHUB:START -->
 
-**452 problems solved**
+**453 problems solved**
 
-![Easy](https://img.shields.io/badge/Difficulty-Easy-00b8a3?style=flat-square) 218  ![Medium](https://img.shields.io/badge/Difficulty-Medium-ffc01e?style=flat-square) 204  ![Hard](https://img.shields.io/badge/Difficulty-Hard-ff375f?style=flat-square) 30
+![Easy](https://img.shields.io/badge/Difficulty-Easy-00b8a3?style=flat-square) 219  ![Medium](https://img.shields.io/badge/Difficulty-Medium-ffc01e?style=flat-square) 204  ![Hard](https://img.shields.io/badge/Difficulty-Hard-ff375f?style=flat-square) 30
 
 | # | Problem | Difficulty | Topic | Language |
 | --- | --- | --- | --- | --- |
@@ -409,6 +409,7 @@ _Synced by AILeetHub._
 | 3227 | [Vowels Game in a String](Math/3227-vowels-game-in-a-string/) | Medium | Math | Java |
 | 3300 | [Minimum Element After Replacement With Digit Sum](Math/3300-minimum-element-after-replacement-with-digit-sum/) | Easy | Math | java |
 | 3345 | [Smallest Divisible Digit Product I](Math/3345-smallest-divisible-digit-product-i/) | Easy | Math | Java |
+| 3360 | [Stone Removal Game](Math/3360-stone-removal-game/) | Easy | Math | Java |
 | 3379 | [Transformed Array](Simulation/3379-transformed-array/) | Easy | Simulation | java |
 | 3414 | [Maximum Score of Non-overlapping Intervals](Dynamic%20Programming/3414-maximum-score-of-non-overlapping-intervals/) | Hard | Dynamic Programming | Java |
 | 3436 | [Find Valid Emails](Database/3436-find-valid-emails/) | Easy | Database | mysql |
