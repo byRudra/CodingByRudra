@@ -4,9 +4,9 @@ _Synced by AILeetHub._
 
 <!-- AILEETHUB:START -->
 
-**454 problems solved**
+**455 problems solved**
 
-![Easy](https://img.shields.io/badge/Difficulty-Easy-00b8a3?style=flat-square) 220  ![Medium](https://img.shields.io/badge/Difficulty-Medium-ffc01e?style=flat-square) 204  ![Hard](https://img.shields.io/badge/Difficulty-Hard-ff375f?style=flat-square) 30
+![Easy](https://img.shields.io/badge/Difficulty-Easy-00b8a3?style=flat-square) 221  ![Medium](https://img.shields.io/badge/Difficulty-Medium-ffc01e?style=flat-square) 204  ![Hard](https://img.shields.io/badge/Difficulty-Hard-ff375f?style=flat-square) 30
 
 | # | Problem | Difficulty | Topic | Language |
 | --- | --- | --- | --- | --- |
@@ -230,6 +230,7 @@ _Synced by AILeetHub._
 | 766 | [Toeplitz Matrix](Matrix/0766-toeplitz-matrix/) | Easy | Matrix | Java |
 | 788 | [Rotated Digits](Dynamic%20Programming/0788-rotated-digits/) | Medium | Dynamic Programming | java |
 | 796 | [Rotate String](String/0796-rotate-string/) | Easy | String | java |
+| 819 | [Most Common Word](Counting/0819-most-common-word/) | Easy | Counting | Java |
 | 832 | [Flipping an Image](Two%20Pointers/0832-flipping-an-image/) | Easy | Two Pointers | java |
 | 835 | [Image Overlap](Matrix/0835-image-overlap/) | Medium | Matrix | Java |
 | 840 | [Magic Squares In Grid](Math/0840-magic-squares-in-grid/) | Medium | Math | java |
